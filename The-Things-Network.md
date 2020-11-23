@@ -5,6 +5,12 @@
 
 ## Use your own gateway for testing
 
+
+## Set up your application
+
+
+
+
 To register your ParkingSign with TTN 
 
 1. Create an account
