@@ -1,6 +1,6 @@
 # Welcome to the LicensePlate2Tangle Parking Sign wiki!
 
-If you ever wanted to build your own awesome private parking sign to allow others to use and pay for your parking spot,
+If you ever wanted to build your own private parking sign to allow others to use and pay for your parking spot,
 while you are at work, this might be for you.
 
 
