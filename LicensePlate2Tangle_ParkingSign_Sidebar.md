@@ -1,10 +1,10 @@
-# LicensePlate2Tnange
+# IOTA ready parking sign
 * [Home][home]
-* Build the Parking Sign
-  * 1. [Order the parts][bom]
-  * 2. [Build-the-hardware][hardware]
-  * 3. [Get the software running][software]
-  * 4. [TTN LoRaWAN network and LicensePlate2Tangle server connection][server]
+* Build your Parking Sign
+  1. [Order the parts][bom]
+  2. [Build-the-hardware][hardware]
+  3. [Get the software running][software]
+  4. [Connect it to the cloud][server]
 * [More interesting stuff][infos]
 * [How to participate][participate]
 
