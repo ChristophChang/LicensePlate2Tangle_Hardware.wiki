@@ -1,4 +1,4 @@
-# IOTA ready parking sign
+# IOTA Parking Sign
 * [Home][home]
 * Build your Parking Sign
   1. [Order the parts][bom]
