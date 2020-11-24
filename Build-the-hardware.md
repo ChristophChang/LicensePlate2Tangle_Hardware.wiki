@@ -1,11 +1,72 @@
-### The brain of the parking sign - STM NUCLEO
+# How to build your personal IOTA enabled parking sign
+
+
+## Order the parts
+In order 
+
+see bill of materials (BOM)
+
+
+## Get your hardware running
+Before you start integrating all at once, I recommend to go step by step to ensure that 
+every component is working as supposed. This will also help you quite a lot in case you
+might have an error.
+
+
+### Introducing the brain of the parking sign the STM NUCLEO
+The nucleo board offers  
+
+However for development the NUCLEO boards have a builtin JTAG debugger, 
+in case you are developing your own code and want to understand what the programm 
+is actually doing or even debug more complex error behavior.
+
+The NUCLEO boards will also be detected as USB storage device, therefore you can 
+just put your .bin files in the storage and the ST-Link will automatically download
+your code to the microcontroller.
+
+With the USB connection you also have a terminal to get information about internal
+states, even without using the debugger.
+
+You simply need to 
+
+https://www.putty.org/
+
+#### The terminal
+
+The I-NUCLEO-LRWAN1 board uses these communication interfaces
+* UART1 : Mainly for controlling the LoRa module
+* I2C : For reading the sensor data chips: temperature, humidity, pressure, acceleration and magnetic field
+
+
+1. A terminal is very cool (I would recommend this approach)
+   UART1 can be used 
+   Connect         
+
+   D8   : UART1 TxD   <->  D8       connect         D1   <->
+   PA10 : UART1 RxD   <->  D2       connect         D0   <->
+
+2. I don't need a terminal 
+
+
+In order to keep the UART for additional information, you will have to do the following configuration:
+
 
 
 ### LoRaWAN radio even for far ditances
 
 For the LoRaWAN connction the STM I-NUCLEO-LRWAN1 shield is used to communicate with a LoRaWAN gateway.
 
+
+
+
+
 [Airtime Calculator](https://avbentem.github.io/airtime-calculator/ttn/eu868)
+
+
+
+
+
+
 
 
 
@@ -56,3 +117,8 @@ https://github.com/USIWP1Module/USI_I-NUCLEO-LRWAN1
 8|GND|GND
 
 
+### Waveshare solar module
+
+
+
+### Housing integration

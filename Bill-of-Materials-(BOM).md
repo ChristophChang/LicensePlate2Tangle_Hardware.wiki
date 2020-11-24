@@ -1,5 +1,7 @@
 # BOM
 
+## Estimated cost
+
 ## STM NUCLEO F
 * Description: 
 * Price: 
