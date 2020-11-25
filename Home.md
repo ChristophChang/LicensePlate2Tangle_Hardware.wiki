@@ -104,4 +104,10 @@ Milestones open or not completed:
 * Receive sensor data from a server -> is implemented and has worked, however there seems to be a bug, for indicating the message was received (might be the LoRaWAN module, the driver, or a problem with the application)
 * Distance sensor works, however is not integrated, since a more intelligent car recognition needs more time (e.g. use a Kalman filter, etc.)
 
-![Lora TTN gateway connection](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/resources/hw_lora_connection.png)
+![Lora TTN gateway connection](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_lora_connection.png)
+
+![Welcome Screen](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_welcome_view.jpg)
+
+![Parking Screen](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_parking_screen.jpg)
+
+![Electronic assembly](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_components.jpg)
