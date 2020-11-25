@@ -73,7 +73,7 @@ For the LoRaWAN connction the STM I-NUCLEO-LRWAN1 shield is used to communicate 
 ## Installation Guide - How to setup your parking sign
 
 
-![parking_sign_pinout](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/parking_sign_pinout.png)
+![parking_sign_pinout](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_pinout.png)
 
 
 
