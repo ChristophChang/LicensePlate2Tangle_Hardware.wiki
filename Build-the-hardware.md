@@ -81,10 +81,6 @@ For the LoRaWAN connction the STM I-NUCLEO-LRWAN1 shield is used to communicate 
 ### I-NUCLEO-LRWAN1
 
 
-
-![i_nucleo_lrwan1](https://www.st.com/bin/ecommerce/api/image.PF264564.en.feature-description-include-personalized-no-cpn-medium.jpg)
-
-
 ### EPaper Display - WaveShare 4.2
 ![Waveshare 4.2](https://www.waveshare.com/w/thumb.php?f=4.2inch-e-paper-module-5.jpg&width=300)
 
@@ -102,11 +98,6 @@ The Waveshare 4.2 is a 400x300 pixel, 4.2inch E-Ink display module, using a SPI 
 37| |PC3|RST|white|External reset pin (Low for reset)
 21| |PB7|BUSY|purple|Busy state output pin (Low for busy) 
 
-https://www.waveshare.com/wiki/4.2inch_e-Paper_Module
-
-
-
-https://github.com/USIWP1Module/USI_I-NUCLEO-LRWAN1
 
 
 ### Ultrasonic distance detector HC-SR04
