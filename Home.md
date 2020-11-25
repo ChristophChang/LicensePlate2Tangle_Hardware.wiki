@@ -26,6 +26,7 @@ https://hackathon.iot2tangle.io/
 
 ## The Team
 The project team consists of three dedicated developers with current task division as follows:
+
 Milan Liebsch - Server application development
 
 Johannes Maisch - Android App development
