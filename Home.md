@@ -106,8 +106,10 @@ Milestones open or not completed:
 
 ![Lora TTN gateway connection](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_lora_connection.png)
 
-![Welcome Screen](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_welcome_view.jpg)
-
-![Parking Screen](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_parking_screen.jpg)
-
 ![Electronic assembly](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_components.jpg)
+
+<img src="https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_welcome_view.jpg" alt="drawing" height="450"/>
+
+<img src="https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_parking_screen.jpg" alt="drawing" height="450"/>
+
+
