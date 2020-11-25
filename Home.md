@@ -60,10 +60,10 @@ Sensor data:
 
 
 ## Instruction how build your own parking sign
-1. Get the materials
-2. Build your your parking sign hardware
-3. Get the software and run it on the device
-4. Integrate it to The Things Network and the server
+1. [Get the materials](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Order-the-parts)
+2. [Build your your parking sign hardware](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Build-the-hardware)
+3. [Get the software and run it on the device](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Get-the-software-running)
+4. [Integrate it to The Things Network and the server](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/TTN-LoRaWAN-network-and-LicensePlate2Tangle-server-connection)
 
 
 ## Project progress for the IOT2TangleHackathon
@@ -83,7 +83,7 @@ Reached parking sign milestones:
 * Start with testing the single hardware components
 
 Regarding the reached firmware milestone and overcome problems:
-* Find driver or in my case adapt the Arduino STM LoRaWAN driver for Mbed os :
+* Find driver or in our case adapt the Arduino STM LoRaWAN driver for Mbed os :
 https://os.mbed.com/users/ChrisChang/code/I-NUCLEO-LRWAN1-mbedPort/
 * Control the epaper display
 * Control the I-Nucleo-LRWAN1 board with AT-commands
