@@ -82,8 +82,6 @@ For the LoRaWAN connction the STM I-NUCLEO-LRWAN1 shield is used to communicate 
 
 
 ### EPaper Display - WaveShare 4.2
-![Waveshare 4.2](https://www.waveshare.com/w/thumb.php?f=4.2inch-e-paper-module-5.jpg&width=300)
-
 The Waveshare 4.2 is a 400x300 pixel, 4.2inch E-Ink display module, using a SPI interface.
 
 
