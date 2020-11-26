@@ -5,7 +5,6 @@
   2. [Build the hardware][hardware]
   3. [Get the software running][software]
   4. [Connect to the cloud][server]
-* [More interesting stuff][infos]
 * [How to participate][participate]
 
 [home]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Home
