@@ -15,5 +15,4 @@
 [software]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Get-the-software-running
 [server]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/TTN-LoRaWAN-network-and-LicensePlate2Tangle-server-connection
 
-[infos]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/More-interesting-stuff
 [participate]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/How-to-participate
