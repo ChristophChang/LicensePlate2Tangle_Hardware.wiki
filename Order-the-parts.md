@@ -5,8 +5,7 @@
 * Link: 
 https://de.farnell.com/stmicroelectronics/nucleo-l152re/nucleo-board-mcu/dp/2394227?gclid
 * Price: 11,97 € \
-![nucleo](https://de.farnell.com/productimages/standard/de_DE/2394223-40.jpg)
-
+![nucleo](https://www.st.com/bin/ecommerce/api/image.PF260002.en.feature-description-include-personalized-no-cpn-large.jpg)
 
 ## I-NUCLEO-LRWAN1
 * Description: Expansion Board, USI LoRa LPWAN Module, Multiple Sensors, For STM32 Nucleo, Arduino Compatible
