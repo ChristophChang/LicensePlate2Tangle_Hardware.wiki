@@ -5,22 +5,23 @@ while you are at work, this might be the site you are looking for.
 ## The project LicensePlate2Tangle
 This parking sign hardware is part of the LicensePlate2Tangle project,
 which also includes a server side application with the business logic for booking and payment options
-with the IOTA crypto currency.
+with IOTA crypto currency.
 An additional Android App allows for direct interaction with the parking sign and server communication. 
 
-LicensePlate2Tangle Project:
+* LicensePlate2Tangle Project:
 https://github.com/Limi11/IOTLicensePlate2Tangle
 
-LicensePlate2Tangle Server: 
+* LicensePlate2Tangle Server: 
 https://github.com/Limi11/LicensePlate2Tangle_Server
 
-LicensePlate2Tangle Android App: 
+* LicensePlate2Tangle Android App: 
 https://www.google.com/url?q=https://github.com/Jomai95/IOTA_App
 
-LicensePlate2Tangle Parking Sign:
+* LicensePlate2Tangle Parking Sign:
 https://github.com/ChristophChang/LicensePlate2Tangle_Hardware
 
-LicensePlate2Tangle is participating in the IOT
+
+LicensePlate2Tangle is participating in the IOT2Tangle Hackathon
 https://hackathon.iot2tangle.io/
 
 
@@ -104,9 +105,9 @@ Milestones open or not completed:
 * Receive sensor data from a server -> is implemented and has worked, however there seems to be a bug, for indicating the message was received (might be the LoRaWAN module, the driver, or a problem with the application)
 * Distance sensor works, however is not integrated, since a more intelligent car recognition needs more time (e.g. use a Kalman filter, etc.)
 
-![Lora TTN gateway connection](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_lora_connection.png)
-
 ![Electronic assembly](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_components.jpg)
+
+![Lora TTN gateway connection](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_lora_connection.png)
 
 <img src="https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_welcome_view.jpg" alt="drawing" height="450"/>
 

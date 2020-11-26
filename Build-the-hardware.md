@@ -1,22 +1,41 @@
-# How to build your personal IOTA enabled parking sign
-
+# How to build the IOTA enabled parking sign
 
 ## Order the parts
-In order 
+Of course before you can start assembling the parts and getting the software installed,
+you have to order the parts.
 
-see bill of materials (BOM)
+The bill of materials, will give you an overview what components you need and 
+a rough cost estimate about the hardware:
 
+You can find our list here: 
+[Bill of materials (BOM)](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Order-the-parts)
+
+The prices and links to the online store, might not be representative for your region.
+If so, you can always look for alternative electronic dealers.
 
 ## Get your hardware running
-Before you start integrating all at once, I recommend to go step by step to ensure that 
-every component is working as supposed. This will also help you quite a lot in case you
-might have an error.
+Connecting the hardware should be straight forward, by using our installation guide
+for connecting the required pins.
+
+So we recommend to proceed in this order
+1. Check if the NUCLEO board jumpers are attached correctly
+2. Mount the I-NUCLEO-LRWAN1 LoRaWAN hat on the board
+3. Connect the UART pins for communication with the LRWAN1 board
+4. Connect the HC-SR04 to the NUCLEO board 
+5. Connect the Waveshare 4.2 epaper dispay to the board
+6. Connect your hardware with an USB cable to your computer
+
+8. [Get the software and run it on the device](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Get-the-software-running)
 
 
-### Introducing the brain of the parking sign the STM NUCLEO
-The nucleo board offers  
+## Check if the NUCLEO board jumpers are attached correctly
+![parking_sign_pinout](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_pinout.png)
 
-However for development the NUCLEO boards have a builtin JTAG debugger, 
+## Check if the NUCLEO board jumpers are attached correctly
+
+
+## Mount the I-NUCLEO-LRWAN1 LoRaWAN hat on the board
+For development the NUCLEO boards have a builtin JTAG debugger, 
 in case you are developing your own code and want to understand what the programm 
 is actually doing or even debug more complex error behavior.
 
@@ -31,7 +50,8 @@ You simply need to
 
 https://www.putty.org/
 
-#### The terminal
+
+## Connect the UART pins for communication with the LRWAN1 board
 
 The I-NUCLEO-LRWAN1 board uses these communication interfaces
 * UART1 : Mainly for controlling the LoRa module
@@ -50,67 +70,35 @@ The I-NUCLEO-LRWAN1 board uses these communication interfaces
 
 In order to keep the UART for additional information, you will have to do the following configuration:
 
+## Connect the HC-SR04 to the NUCLEO board 
+
+Ultrasonic distance detector HC-SR04
+
+**CN7 NUCLEO**|**STM32 Pins**|**HC-SR04 Pins**
+:-----:|:-----:|:-----:
+12|+3,3V|VCC +3,3V
+2|PC11|Trigger
+4|PD2|Echo
+8|GND|GND
 
 
-### LoRaWAN radio even for far ditances
-
-For the LoRaWAN connction the STM I-NUCLEO-LRWAN1 shield is used to communicate with a LoRaWAN gateway.
-
-
-
-
-
-[Airtime Calculator](https://avbentem.github.io/airtime-calculator/ttn/eu868)
-
-
-
-
-
-
-
-
-
-## Installation Guide - How to setup your parking sign
-
-
-![parking_sign_pinout](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_pinout.png)
-
-
-
-
-### I-NUCLEO-LRWAN1
-
-
-### EPaper Display - WaveShare 4.2
+## Connect the Waveshare 4.2 epaper dispay to the board
 The Waveshare 4.2 is a 400x300 pixel, 4.2inch E-Ink display module, using a SPI interface.
-
 
 **CN7**|**STM32 Signal**|**STM32 Pins**|**Waveshare Pins**|**Color**|**Description**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 16| | |VCC|grey|3.3V
 19| | |GND|brown|GND
-3|SPI3\_MOSI|PC12|DIN|blue|SPI MOSI
-1|SPI3\_SCK|PC10|CLK|yellow|SPI SCK
+3|SPI3\_MOSI|PA12|DIN|blue|SPI MOSI
+1|SPI3\_SCK|PA5|CLK|yellow|SPI SCK
 17|SPI3\_NSS|PA15|CS|orange|SPI chip select (Low active)
 35| |PC2|DC|green|Data/Command control pin (High for data, and low for command)
 37| |PC3|RST|white|External reset pin (Low for reset)
 21| |PB7|BUSY|purple|Busy state output pin (Low for busy) 
 
 
+## Connect your hardware with an USB cable to your computer
+For using the onboard ST-JTAG debugger get and install the driver for the ST-LINK:
 
-### Ultrasonic distance detector HC-SR04
-
-
-**CN7 NUCLEO**|**STM32 Pins**|**HC-SR04 Pins**
-:-----:|:-----:|:-----:
-12|+5V|VCC +5V
-2|PC11|Trigger
-4|PD2|Echo
-8|GND|GND
-
-
-### Waveshare solar module
-
-
-
-### Housing integration
+STSW-LINK009
+https://www.st.com/en/development-tools/st-link-v2.html#tools-software
