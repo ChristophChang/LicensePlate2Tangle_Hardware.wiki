@@ -28,47 +28,26 @@ So we recommend to proceed in this order
 8. [Get the software and run it on the device](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Get-the-software-running)
 
 
-## Check if the NUCLEO board jumpers are attached correctly
+## Parking Sign Pinout
 ![parking_sign_pinout](https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/hw_pinout.png)
-
-## Check if the NUCLEO board jumpers are attached correctly
-
-
-## Mount the I-NUCLEO-LRWAN1 LoRaWAN hat on the board
-For development the NUCLEO boards have a builtin JTAG debugger, 
-in case you are developing your own code and want to understand what the programm 
-is actually doing or even debug more complex error behavior.
-
-The NUCLEO boards will also be detected as USB storage device, therefore you can 
-just put your .bin files in the storage and the ST-Link will automatically download
-your code to the microcontroller.
-
-With the USB connection you also have a terminal to get information about internal
-states, even without using the debugger.
-
-You simply need to 
-
-https://www.putty.org/
 
 
 ## Connect the UART pins for communication with the LRWAN1 board
-
 The I-NUCLEO-LRWAN1 board uses these communication interfaces
-* UART1 : Mainly for controlling the LoRa module
+* UART : Mainly for controlling the LoRa module
 * I2C : For reading the sensor data chips: temperature, humidity, pressure, acceleration and magnetic field
 
+The LRWAN1 board UART pins are by default not connected to the NUCLEO microcontroller, this would 
+require additional 0 ohm resistors. Also the terminal would not be usable in this case.
 
-1. A terminal is very cool (I would recommend this approach)
-   UART1 can be used 
-   Connect         
+So instead of using the usart for the USB terminal, we use the free USART pin on UART1:
 
-   D8   : UART1 TxD   <->  D8       connect         D1   <->
-   PA10 : UART1 RxD   <->  D2       connect         D0   <->
-
-2. I don't need a terminal 
+**CN10 NUCLEO**|**STM32 Pins**|**Signal**| |**CN10 to LRWAN1**|**Arduino Connector**|**Signal**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+21|PA9|UART1 TxD|<->|35|D1|LPUART RxD
+33|PA10|UART1 RxD|<->|37|D0|LPUART TxD
 
 
-In order to keep the UART for additional information, you will have to do the following configuration:
 
 ## Connect the HC-SR04 to the NUCLEO board 
 

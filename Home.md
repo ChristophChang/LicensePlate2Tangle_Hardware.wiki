@@ -8,9 +8,10 @@ which also includes a server side application with the business logic for bookin
 with IOTA crypto currency.
 An additional Android App allows for direct interaction with the parking sign and server communication. 
 
-* LicensePlate2Tangle Project:
+LicensePlate2Tangle Project: \
 https://github.com/Limi11/IOTLicensePlate2Tangle
 
+Sub Projects:
 * LicensePlate2Tangle Server: 
 https://github.com/Limi11/LicensePlate2Tangle_Server
 
@@ -21,7 +22,7 @@ https://www.google.com/url?q=https://github.com/Jomai95/IOTA_App
 https://github.com/ChristophChang/LicensePlate2Tangle_Hardware
 
 
-LicensePlate2Tangle is participating in the IOT2Tangle Hackathon
+LicensePlate2Tangle is participating in the IOT2Tangle Hackathon \
 https://hackathon.iot2tangle.io/
 
 
