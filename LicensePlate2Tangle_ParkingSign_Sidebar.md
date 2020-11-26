@@ -5,7 +5,6 @@
   2. [Build the hardware][hardware]
   3. [Get the software running][software]
   4. [Connect to the cloud][server]
-* [How to participate][participate]
 
 [home]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Home
 
@@ -13,5 +12,3 @@
 [hardware]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Build-the-hardware
 [software]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/Get-the-software-running
 [server]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/TTN-LoRaWAN-network-and-LicensePlate2Tangle-server-connection
-
-[participate]: https://github.com/ChristophChang/LicensePlate2Tangle_Hardware/wiki/How-to-participate
